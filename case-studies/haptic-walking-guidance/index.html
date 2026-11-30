@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Haptic Walking Guidance — Case Study | Joel Jojy</title>
+  <meta name="description" content="A Google Maps walking-navigation concept using distinct vibration patterns to help people follow directions with their phones in their pockets.">
+  <meta property="og:title" content="Haptic Walking Guidance — Look up. Walk on.">
+  <meta property="og:description" content="An independent mobile feature concept by Joel Jojy, with interface designs, vibration patterns and a walkthrough.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://joejojy.github.io/Portfolio/case-studies/haptic-walking-guidance/media/overview.jpg">
+  <meta name="theme-color" content="#101722">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./study.css">
+</head>
+<body>
+  <a class="skip" href="#story">Skip to case study</a>
+  <header class="site-head"><a class="brand" href="../../">JJ<span>Joel Jojy</span></a><a href="../../#works">Back to work ↗</a></header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">PRODUCT DESIGN / MOBILE EXPERIENCE / 2026</p>
+      <h1>Haptic Walking Guidance<span>Look up.<br>Walk on.</span></h1>
+      <p class="intro">A Google Maps feature concept that lets you feel walking directions through vibration, keeping your attention on the city around you instead of the screen in your hand.</p>
+      <div class="actions"><a class="button primary" href="#walkthrough">Watch the walkthrough ↓</a><a class="button" href="#patterns">Explore vibration cues ↓</a><a class="text-link" href="#interface">View the interface ↓</a></div>
+      <img class="overview" src="./media/overview.jpg" width="1800" height="1120" alt="Three Android phones demonstrating the walking route, vibration cue tutorial, and active navigation with vibration guidance selected">
+      <div class="facts"><p><span>MY CONTRIBUTION</span>Concept, UX flows, UI &amp; motion design</p><p><span>DELIVERABLE</span>Four mobile screens and a 22.5-second walkthrough</p><p><span>STATUS</span>Independent feature exploration</p></div>
+    </section>
+    <div id="story" class="story">
+      <section class="story-row">
+        <p class="eyebrow">01 / THE PROBLEM</p>
+        <div><h2>I wanted to explore the city, not my phone.</h2>
+          <p>While exploring a city on foot, I found myself constantly checking my phone for directions. I wanted to enjoy the surroundings, and I didn't want to wear earphones just to hear turn-by-turn instructions.</p>
+          <p>That experience led to a simple question: what if navigation could be something we feel, rather than something we have to look at or listen to?</p>
+          <p class="note">This exploration originated in a personal observation, not a formal user study.</p>
+        </div>
+      </section>
+      <section class="story-row">
+        <p class="eyebrow">02 / THE IDEA</p>
+        <div><h2>Directions, translated into touch.</h2>
+          <p>Haptic walking guidance introduces a small vocabulary of distinguishable vibration patterns. A short pulse signals an approaching turn, two short pulses indicate left, one longer pulse indicates right, and three quick pulses indicate an updated route.</p>
+          <p>Rather than creating a separate navigation experience, the concept adds a guidance preference within the familiar walking route and navigation settings. Audio guidance remains available separately.</p>
+        </div>
+      </section>
+      <section class="flow-section">
+        <p class="eyebrow">03 / THE EXPERIENCE</p>
+        <h2>Learn once. Then keep walking.</h2>
+        <div class="flow-grid">
+          <article><span class="role">01 / ENABLE</span><h3>Navigation settings → Walking options</h3><p>Enable haptic guidance as a walking preference. The route preview makes the active setting visible and offers optional audio cues.</p></article>
+          <article><span class="role">02 / LEARN</span><h3>Walking route → Vibration tutorial</h3><p>Before starting, preview each of the four vibration patterns. Each row pairs the meaning with a graphic representation and a Play control.</p></article>
+          <article><span class="role">03 / START</span><h3>Start walking → Active navigation</h3><p>After practising the cues, begin the route. The familiar map and turn instructions remain available if the user needs visual context.</p></article>
+          <article><span class="role">04 / CONTROL</span><h3>Sound → Vibration → Both</h3><p>During navigation, change how directions are delivered. A Test button provides a quick way to check vibration without leaving the route.</p></article>
+        </div>
+      </section>
+      <section id="walkthrough" class="walkthrough">
+        <div class="section-heading"><div><p class="eyebrow">04 / THE WALKTHROUGH</p><h2>From directions to a pocket-ready walk.</h2></div><span>22.5 SECONDS · 1080 × 1920 · ANDROID</span></div>
+        <div class="video-stage">
+          <div class="video-copy"><p class="eyebrow">FIRST-TIME EXPERIENCE</p><h3>Feel your directions.<br>Keep walking.</h3><p>See the feature enabled, the four cues previewed, and the transition into active navigation.</p><p class="note">Sound effects represent the proposed vibration patterns in the video.</p></div>
+          <video controls playsinline preload="metadata" poster="./media/video-poster.jpg" aria-label="Haptic walking guidance feature walkthrough showing settings, walking route, vibration cues and active navigation"><source src="./media/haptic-walking-walkthrough.mp4" type="video/mp4">Your browser does not support video. <a href="./media/haptic-walking-walkthrough.mp4">Download the walkthrough</a>.</video>
+        </div>
+      </section>
+      <section id="patterns" class="patterns">
+        <p class="eyebrow">05 / A SMALL LANGUAGE OF TOUCH</p>
+        <h2>Four patterns. Four meanings.</h2>
+        <p class="section-intro">The pulse vocabulary is intentionally small. Try each pattern to see its rhythm; supported devices may also vibrate.</p>
+        <div class="cue-grid">
+          <button class="cue-card" type="button" data-pattern="140" data-cue="Turn coming"><span class="cue-name">Turn coming</span><span class="cue-description">One short pulse</span><span class="rhythm" aria-hidden="true"><i></i></span><span class="cue-play">▶ Play</span></button>
+          <button class="cue-card" type="button" data-pattern="140,110,140" data-cue="Turn left"><span class="cue-name">Turn left</span><span class="cue-description">Two short pulses</span><span class="rhythm" aria-hidden="true"><i></i><i></i></span><span class="cue-play">▶ Play</span></button>
+          <button class="cue-card" type="button" data-pattern="510" data-cue="Turn right"><span class="cue-name">Turn right</span><span class="cue-description">One longer pulse</span><span class="rhythm" aria-hidden="true"><i class="long"></i></span><span class="cue-play">▶ Play</span></button>
+          <button class="cue-card" type="button" data-pattern="120,110,120,110,120" data-cue="Route updated"><span class="cue-name">Route updated</span><span class="cue-description">Three quick pulses</span><span class="rhythm" aria-hidden="true"><i></i><i></i><i></i></span><span class="cue-play">▶ Play</span></button>
+        </div>
+        <p class="note cue-status" role="status" aria-live="polite">Choose a cue to preview it. Vibration depends on device and browser support.</p>
+        <p class="note">These are illustrative patterns, not validated timings. The distinction between short and long pulses would need usability testing.</p>
+      </section>
+      <section class="decisions">
+        <p class="eyebrow">06 / THE DESIGN DECISIONS</p>
+        <h2>Less interaction. More awareness.</h2>
+        <div class="decision-grid">
+          <article><span>01</span><h3>Keep it inside walking navigation.</h3><p>Haptic guidance appears where walkers already make decisions about their route. Existing controls and visual directions remain available.</p></article>
+          <article><span>02</span><h3>Teach before the journey.</h3><p>A short, optional tutorial lets users associate each pattern with an action before they need to rely on it outdoors.</p></article>
+          <article><span>03</span><h3>Give the user a choice.</h3><p>Vibration-only, sound-only and combined guidance address different preferences. Earphones are not required.</p></article>
+          <article><span>04</span><h3>Make cues distinguishable.</h3><p>Varying pulse count and duration gives the patterns a simple rhythm. The route-update cue remains distinct from the turning cues.</p></article>
+        </div>
+      </section>
+      <section id="interface" class="screens-section">
+        <p class="eyebrow">07 / THE INTERFACE</p>
+        <h2>A familiar map, one new way to navigate.</h2>
+        <p class="section-intro">The four original high-resolution concept mockups show the entire proposed feature: settings, route preview, learning the cues, and active-navigation controls. Select any screen to open the original artwork.</p>
+        <div class="screen-grid">
+          <figure><a href="./media/screens/settings.png" target="_blank" rel="noopener"><img src="./media/screens/settings.webp" width="512" height="1109" loading="lazy" alt="Navigation settings with detailed voice guidance, haptic guidance and preview vibration patterns"></a><figcaption>01 / Navigation settings<br><span>Set the walking preference</span></figcaption></figure>
+          <figure><a href="./media/screens/route.png" target="_blank" rel="noopener"><img src="./media/screens/route.webp" width="512" height="1109" loading="lazy" alt="Walking route to Union Square showing 12 minutes, enabled haptic guidance and optional audio cues"></a><figcaption>02 / Walking route<br><span>Confirm haptics before departure</span></figcaption></figure>
+          <figure><a href="./media/screens/tutorial.png" target="_blank" rel="noopener"><img src="./media/screens/tutorial.webp" width="512" height="1109" loading="lazy" alt="Vibration tutorial showing four distinct pulse patterns with Play controls and a Start walking button"></a><figcaption>03 / Learn vibration cues<br><span>Practise and start walking</span></figcaption></figure>
+          <figure><a href="./media/screens/navigation.png" target="_blank" rel="noopener"><img src="./media/screens/navigation.webp" width="512" height="1109" loading="lazy" alt="Active walking directions showing turn right onto Pine Street, vibration selected and Test button"></a><figcaption>04 / Active navigation<br><span>Choose a guidance mode</span></figcaption></figure>
+        </div>
+      </section>
+      <section class="story-row">
+        <p class="eyebrow">08 / OUTCOME &amp; NEXT STEPS</p>
+        <div><h2>A feature direction, ready to test on foot.</h2>
+          <p>The result is a four-screen product concept, a motion walkthrough and a small interactive rhythm demonstration.</p>
+          <p>Next, I would test whether walkers can distinguish the cues in their pockets, recognise them without prompting, and understand when they need to check the map. Testing would also explore differences in clothing, phone models, movement and noisy environments.</p>
+          <p class="note">Haptics should complement situational awareness, not replace it. The proposed feature has no live routing, GPS, or Maps integration. It has not been validated with real-world users, and no outcome metrics are claimed.</p>
+        </div>
+      </section>
+      <section id="files" class="files">
+        <p class="eyebrow">09 / EXPLORE THE WORK</p>
+        <h2>See the details. Follow the flow.</h2>
+        <div class="download-grid">
+          <a href="./downloads/haptic-walking-ui-screens.zip" download><strong>High-resolution UI screens ↓</strong><span>Four original PNG mockups and design notes</span></a>
+          <a href="./media/haptic-walking-walkthrough.mp4" download><strong>Feature walkthrough ↓</strong><span>1080 × 1920 MP4 · 30 fps · 22.5 seconds</span></a>
+          <a href="./downloads/haptic-walking-design-notes.txt" download><strong>Design and interaction notes ↓</strong><span>Concept, cue vocabulary, flow and test hypotheses</span></a>
+          <a href="#patterns"><strong>Preview the pulse patterns ↑</strong><span>Interactive visual rhythm demonstration</span></a>
+        </div>
+        <p class="note">Design deliverables are concept artwork and video; a live navigation implementation or editable Figma file is not included.</p>
+      </section>
+    </div>
+    <footer><a href="../../#works">← More work by Joel Jojy</a><p>Independent design exploration. Unaffiliated with Google. Google Maps and Google brand names belong to their respective owners.</p></footer>
+  </main>
+  <script src="./cues.js"></script>
+</body>
+</html>
