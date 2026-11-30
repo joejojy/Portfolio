@@ -1,0 +1,27 @@
+HAPTIC WALKING GUIDANCE
+An independent Google Maps mobile feature concept — Joel Jojy, 2026
+
+ORIGIN
+While exploring a city on foot, I found myself repeatedly checking my phone for directions instead of enjoying my surroundings. I did not want to wear earphones for audio guidance. The idea: translate the most important walking navigation instructions into touch.
+
+PROPOSED FLOW
+1. Navigation settings: enable haptic guidance under Walking options.
+2. Walking route preview: show the active preference and optional audio cues.
+3. First-time tutorial: preview four vibration patterns before starting.
+4. Start walking: enter active navigation; select Sound, Vibration or Sound + vibration; Test vibration when needed.
+
+PROPOSED CUES
+Turn coming: one short pulse.
+Turn left: two short pulses.
+Turn right: one longer pulse.
+Route updated: three quick pulses.
+Timing used in the page's visual demonstration is illustrative, not validated.
+
+DESIGN DECISIONS
+Use familiar navigation placement rather than a separate app. Make audio optional. Keep live visual direction controls accessible. Let users learn before relying on haptics.
+
+DELIVERABLES
+Four high-resolution mobile concept PNGs, one 22.5-second 1080 x 1920 walkthrough and a visual rhythm demonstration.
+
+VALIDATION STILL NEEDED
+Identify distinguishability and recall across Android devices, clothing and motion conditions. Test recognition of route updates and recovery after missed cues. Explore safe fallback to visual or audio guidance. This concept is not a live navigation service, and no research results, measured improvements or Google affiliation are claimed.
