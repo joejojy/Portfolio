@@ -68,6 +68,24 @@
   "worksIntro": "Selected work focused on product thinking, interface craft, frontend delivery, and NDA-safe proof where private product surfaces cannot be shown.",
   "projects": [
     {
+      "title": "Haptic Walking Guidance",
+      "type": "Mobile Navigation Feature Concept",
+      "year": "2026",
+      "tags": [
+        "Product Design",
+        "UX/UI",
+        "Interaction Design",
+        "Motion"
+      ],
+      "summary": "A Google Maps feature concept born from exploring a city on foot: learn four vibration patterns, keep your phone in your pocket, and follow walking directions without relying on audio or constant screen checks.",
+      "image": "./case-studies/haptic-walking-guidance/media/overview.jpg",
+      "link": "./case-studies/haptic-walking-guidance/",
+      "secondaryLink": "./case-studies/haptic-walking-guidance/media/haptic-walking-walkthrough.mp4",
+      "secondaryLabel": "Watch feature walkthrough",
+      "notice": "Independent design exploration",
+      "slug": "haptic-walking-guidance"
+    },
+    {
       "title": "Spotify Listen Later",
       "type": "Mobile + Web Feature Concept",
       "year": "2026",
@@ -211,6 +229,12 @@
     }
   ],
   "caseStudies": [
+    {
+      "title": "Haptic Walking Guidance",
+      "copy": "Look up. Walk on. A Google Maps walking-navigation concept that translates directions into four distinct vibration patterns. Explore the personal observation, first-time learning flow, interactive cue demonstration, four UI screens and feature walkthrough.",
+      "link": "./case-studies/haptic-walking-guidance/",
+      "label": "Explore the case study"
+    },
     {
       "title": "Spotify Listen Later",
       "copy": "Save now. Listen later. A mobile and web feature concept with a quick-save clock, familiar menus, a dedicated library collection, horizontal progress bars and clear listening states. Explore the design decisions, UI boards and 4K walkthrough.",
