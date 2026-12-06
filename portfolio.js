@@ -11,23 +11,23 @@ window.toggleMenu = function() {
 
 const fallbackPortfolio = {
   profile: {
-    name: "Your Name",
+    name: "Joel Jojy",
     initials: "JJ",
-    role: "Product Designer + Design Engineer",
-    headline: "I design and ship AI-ready product interfaces.",
-    intro: "I shape mobile and web experiences from messy ideas into crisp, human interfaces.",
+    role: "Product Designer",
+    headline: "Complex workflows. Clear experiences.",
+    intro: "4+ years across SaaS, fintech, cybersecurity, ecommerce, and hospitality. Product design through to frontend delivery.",
     currentFocus: "Open to remote product work",
-    email: "hello@example.com",
-    resume: "./assets/resume/Joel_Jojy_Design_Engineer_Resume.docx"
+    email: "joeljojy10@gmail.com",
+    resume: "./assets/resume/Joel_Jojy_Product_Designer_Resume.pdf"
   },
   stats: [
     { value: "12+", label: "Projects shaped" },
     { value: "4+", label: "Years practicing" },
-    { value: "96", label: "Usability score" }
+    { value: "Remote", label: "India and global teams" }
   ],
   about: {
     heading: "I turn research, flows, and pixels into products people can actually use.",
-    copy: "I am a UI/UX designer who enjoys research, flows, prototyping, and interface craft. Replace this with your own story, process, and the kind of teams or projects you want to attract.",
+    copy: "I work across product flows, interaction design, visual systems, and implementation. My computer science background helps me collaborate with engineers and carry design decisions into working frontend experiences.",
     focus: ["Product strategy and user flows", "Wireframes, visual systems, and prototypes", "Usability improvements for web and mobile"],
     tools: ["Figma", "FigJam", "Framer", "Adobe XD", "Notion", "Miro"]
   },
@@ -39,7 +39,7 @@ const fallbackPortfolio = {
   ],
   worksIntro: "",
   projects: [
-    { title: "BankDash", type: "Dashboard", year: "2025", tags: ["UI/UX", "Fintech", "Dashboard"], summary: "A unified fintech platform that simplifies complex financial management.", image: "https://images2.imgbox.com/9b/df/36KS4T4A_o.png", link: "https://www.behance.net/gallery/240316853/BankDash-Finance-Management-Dashboard", slug: "bankdash-finance-dashboard" }
+    { title: "Cafe Meadows", type: "Drive-through Digital Menu", year: "2026", tags: ["UI/UX"], summary: "Client project covering a digital menu, item discovery, and Google Sheets content updates.", image: "./case-studies/cafe-meadows/media/overview.jpg", link: "./case-studies/cafe-meadows/", notice: "Client project / Design & development", slug: "cafe-meadows" }
   ],
   caseStudies: [],
   contact: {
@@ -128,7 +128,15 @@ function renderPortfolio() {
     elements.headerEmail.textContent = profile.email;
   }
   setText(elements.heroEyebrow, profile.role);
-  setText(elements.heroTitle, profile.headline);
+  if (elements.heroTitle) {
+    const lines = String(profile.headline || "").split(/(?<=\.)\s+/);
+    elements.heroTitle.replaceChildren(...lines.map(text => {
+      const line = document.createElement("span");
+      line.className = "hero-title-line";
+      line.textContent = text;
+      return line;
+    }));
+  }
   setText(elements.heroIntro, profile.intro);
   setText(elements.currentFocus, profile.currentFocus);
   setText(elements.aboutTitle, about.heading);
@@ -211,29 +219,13 @@ function renderProjects(projects) {
   if (!elements.projectGrid || !elements.projectCardTemplate) return;
   if (typeof state.projectFlowCleanup === "function") state.projectFlowCleanup();
   elements.projectGrid.innerHTML = "";
-
-  const viewport = document.createElement("div");
-  const track = document.createElement("div");
-  const sourceProjects = projects.length ? projects : fallbackPortfolio.projects;
-  const totalProjects = String(sourceProjects.length).padStart(2, "0");
-  const flowProjects = buildProjectFlowItems(sourceProjects);
-
-  viewport.className = "project-viewport";
-  track.className = "project-track";
-
-  flowProjects.forEach((project, projectIndex) => {
-    track.appendChild(createProjectCard(project, projectIndex));
-  });
-
-  viewport.appendChild(track);
-  elements.projectGrid.appendChild(viewport);
-  if (elements.projectCount) elements.projectCount.textContent = `01 / ${totalProjects}`;
-  state.projectFlowCleanup = bindProjectFlow({
-    viewport,
-    track,
-    flowTotal: flowProjects.length,
-    projectTotal: sourceProjects.length
-  });
+  const order = ["mahameru-innovations", "vaytrion-brand", "inspire-media", "zomato-party", "agent-arcade", "cafe-meadows"];
+  const available = projects;
+  const featured = order.map(slug => available.find(project => project.slug === slug)).filter(Boolean);
+  featured.forEach(project => elements.projectGrid.appendChild(createProjectCard(project)));
+  const remaining = available.filter(project => !order.includes(project.slug));
+  remaining.forEach(project => elements.projectGrid.appendChild(createProjectCard(project)));
+  state.projectFlowCleanup = null;
 }
 
 function buildProjectFlowItems(projects) {
@@ -273,43 +265,17 @@ function createProjectCard(project, index = 0) {
   };
 
   card.classList.remove("tilt-card");
-  card.classList.add(`project-card--${index % 5}`);
   card.dataset.slug = project.slug || "";
-  card.tabIndex = 0;
-  card.setAttribute("role", "link");
-  card.setAttribute("aria-label", `Open ${projectCard.title} project`);
-  card.addEventListener("click", (event) => {
-    if (event.target.closest("a")) return;
-    window.open(projectCard.projectUrl, "_blank", "noopener,noreferrer");
-  });
-  card.addEventListener("keydown", (event) => {
-    if (event.key === "Enter" || event.key === " ") {
-      event.preventDefault();
-      window.open(projectCard.projectUrl, "_blank", "noopener,noreferrer");
-    }
-  });
 
   linkWrap.href = projectCard.projectUrl;
   image.src = projectCard.thumbnail;
   image.alt = `${projectCard.title} project preview`;
-  if (projectCard.media && video) {
-    video.src = projectCard.media;
-    video.setAttribute("aria-label", `${projectCard.title} motion preview`);
-    card.addEventListener("mouseenter", () => video.play().catch(() => {}));
-    card.addEventListener("focusin", () => video.play().catch(() => {}));
-    card.addEventListener("mouseleave", () => {
-      video.pause();
-      video.currentTime = 0;
-    });
-    card.addEventListener("focusout", () => {
-      video.pause();
-      video.currentTime = 0;
-    });
-  } else if (video) {
-    video.remove();
-  }
+  if (video) video.remove();
   meta.textContent = [projectCard.category, projectCard.year].filter(Boolean).join(" / ");
-  title.textContent = projectCard.title;
+  const titleLink = document.createElement("a");
+  titleLink.href = projectCard.projectUrl;
+  titleLink.textContent = projectCard.title;
+  title.appendChild(titleLink);
   summary.textContent = projectCard.description;
   if (projectCard.notice && notice) {
     notice.textContent = projectCard.notice;
@@ -318,13 +284,21 @@ function createProjectCard(project, index = 0) {
   }
   renderChips(tags, projectCard.tags);
   link.href = projectCard.projectUrl;
-  link.textContent = "VIEW PROJECT";
+  const isCaseStudy = projectCard.projectUrl.includes("case-studies/");
+  link.textContent = isCaseStudy ? "Read case study" : "Explore live project";
+  linkWrap.setAttribute("aria-label", `Explore ${projectCard.title}`);
   if (projectCard.secondaryUrl && projectCard.secondaryLabel && secondaryLink) {
     secondaryLink.href = projectCard.secondaryUrl;
     secondaryLink.textContent = projectCard.secondaryLabel;
   } else if (secondaryLink) {
     secondaryLink.remove();
   }
+  [linkWrap, titleLink, link, secondaryLink].filter(Boolean).forEach(anchor => {
+    if (/^https?:/i.test(anchor.getAttribute("href") || "")) {
+      anchor.target = "_blank";
+      anchor.rel = "noopener noreferrer";
+    }
+  });
 
   return card;
 }
@@ -767,7 +741,9 @@ function bindHamburger() {
     hamburger.setAttribute("aria-expanded", "false");
     mobileNav.classList.remove("is-open");
     mobileNav.setAttribute("aria-hidden", "true");
+    mobileNav.inert = true;
     document.body.style.overflow = "";
+    hamburger.focus();
   };
 
   hamburger.addEventListener("click", function() {
@@ -775,7 +751,9 @@ function bindHamburger() {
     hamburger.setAttribute("aria-expanded", String(!expanded));
     mobileNav.classList.toggle("is-open", !expanded);
     mobileNav.setAttribute("aria-hidden", String(expanded));
+    mobileNav.inert = expanded;
     document.body.style.overflow = expanded ? "" : "hidden";
+    if (!expanded) closeBtn?.focus();
   });
 
   closeBtn?.addEventListener("click", closeMenu);
@@ -787,6 +765,12 @@ function bindHamburger() {
   document.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && mobileNav.classList.contains("is-open")) {
       closeMenu();
+    }
+    if (e.key === "Tab" && mobileNav.classList.contains("is-open")) {
+      const controls = [...mobileNav.querySelectorAll("button, a[href]")];
+      const first = controls[0], last = controls[controls.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
     }
   });
 }

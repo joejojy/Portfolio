@@ -16,12 +16,13 @@ const types = {
   ".webp": "image/webp",
   ".svg": "image/svg+xml",
   ".mp4": "video/mp4",
+  ".pdf": "application/pdf",
   ".docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document"
 };
 
 http.createServer((request, response) => {
   const url = new URL(request.url, `http://${host}:${port}`);
-  const pathname = url.pathname === "/" ? "/portfolio.html" : url.pathname;
+  const pathname = url.pathname === "/" ? "/portfolio.html" : url.pathname.endsWith("/") ? `${url.pathname}index.html` : url.pathname;
   const filePath = path.resolve(root, `.${decodeURIComponent(pathname)}`);
 
   if (!filePath.startsWith(root)) {

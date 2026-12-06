@@ -1,0 +1,183 @@
+/* Homepage styles are independent of the retired carousel layout. */
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; background: #101712; }
+body.hiring-portfolio {
+  --ink: #f3f4f0;
+  --muted: #b6beb8;
+  --line: #344139;
+  --acid: #a4ebbf;
+  --gutter: 40px;
+  margin: 0;
+  background: #101712;
+  color: var(--ink);
+  font-family: "Archivo", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  letter-spacing: 0;
+}
+[hidden] { display: none !important; }
+.hiring-portfolio img { display: block; max-width: 100%; }
+.hiring-portfolio a { color: inherit; text-underline-offset: 4px; }
+.hiring-portfolio button { font: inherit; }
+.hiring-portfolio :focus-visible { outline: 3px solid #f5cd76; outline-offset: 4px; }
+.hiring-portfolio h1, .hiring-portfolio h2, .hiring-portfolio h3, .hiring-portfolio p { margin: 0; letter-spacing: 0; overflow-wrap: break-word; }
+.hiring-portfolio h1, .hiring-portfolio h2 { font-family: "Fraunces", Georgia, serif; font-weight: 600; line-height: 1.16; }
+.hiring-portfolio h2 { font-size: 34px; }
+.hiring-portfolio h3 { font-size: 18px; font-weight: 600; line-height: 1.4; }
+.hiring-portfolio main, .hiring-portfolio .site-footer { max-width: 1280px; margin-inline: auto; }
+.hiring-portfolio main { padding-inline: var(--gutter); }
+.hiring-portfolio section[id], .hiring-portfolio .anchor-target { scroll-margin-top: 104px; }
+.hiring-portfolio .skip-link { position: fixed; top: 12px; left: 16px; z-index: 200; padding: 12px 16px; color: #101712; background: var(--ink); transform: translateY(-160%); }
+.hiring-portfolio .skip-link:focus { transform: none; }
+.hiring-portfolio .portfolio-header { position: sticky; top: 0; z-index: 60; display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 84px; padding: 16px max(40px, calc((100% - 1200px) / 2)); background: #101712; border-bottom: 1px solid var(--line); }
+.hiring-portfolio .brand-mark { display: inline-flex; align-items: center; gap: 12px; text-decoration: none; white-space: nowrap; }
+.hiring-portfolio #brand-initials { display: grid; place-items: center; width: 34px; height: 34px; border: 1px solid var(--line); font-size: 13px; font-weight: 700; border-radius: 4px; color: var(--acid); }
+.hiring-portfolio .brand-name { font-size: 17px; font-weight: 600; }
+.hiring-portfolio .site-nav { display: flex; align-items: center; gap: 8px; }
+.hiring-portfolio .site-nav a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 12px; text-decoration: none; border-radius: 4px; font-size: 14px; font-weight: 500; }
+.hiring-portfolio .site-nav a:hover { color: var(--acid); background: #1d2b22; }
+.hiring-portfolio .site-nav .nav-resume { border: 1px solid var(--line); color: var(--acid); }
+.hiring-portfolio .file-type { font-size: 12px; margin-left: 8px; }
+.hiring-portfolio .hamburger { display: none; width: 44px; height: 44px; border: 1px solid var(--line); border-radius: 4px; background: transparent; align-items: center; justify-content: center; flex-direction: column; gap: 5px; cursor: pointer; }
+.hiring-portfolio .hamburger span { width: 20px; height: 2px; background: var(--ink); }
+.hiring-portfolio .mobile-nav { display: none; position: fixed; inset: 0; z-index: 100; background: #101712; padding: 88px 24px 32px; }
+.hiring-portfolio .mobile-nav.is-open { display: block; }
+.hiring-portfolio .mobile-nav-close { position: absolute; right: 24px; top: 16px; width: 44px; height: 44px; color: var(--ink); background: none; border: 1px solid var(--line); border-radius: 4px; font-size: 30px; line-height: 1; cursor: pointer; }
+.hiring-portfolio .mobile-nav nav { display: flex; flex-direction: column; gap: 12px; }
+.hiring-portfolio .mobile-nav a { display: block; padding: 12px 0; font-size: 24px; text-decoration: none; border-bottom: 1px solid var(--line); }
+.hiring-portfolio .eyebrow, .hiring-portfolio .section-index { font-size: 12px; line-height: 1.5; font-weight: 600; text-transform: uppercase; color: var(--acid); }
+.hiring-portfolio .hero-section { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 48px; align-items: start; padding: 56px 0; }
+.hiring-portfolio .hero-copy { min-width: 0; }
+.hiring-portfolio #hero-title { max-width: 20ch; margin-top: 16px; font-size: 56px; line-height: 1.1; }
+.hiring-portfolio .hero-title-line { display: block; }
+.hiring-portfolio .hero-positioning { max-width: 52ch; margin-top: 24px; font-size: 17px; color: var(--muted); }
+.hiring-portfolio .hero-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 24px; }
+.hiring-portfolio .button { display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 48px; padding: 12px 16px; border: 1px solid var(--line); border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 600; line-height: 1.4; }
+.hiring-portfolio .button.primary { background: var(--acid); border-color: var(--acid); color: #101712; }
+.hiring-portfolio .button:hover { background: #c5f4d6; color: #101712; }
+.hiring-portfolio .hero-rail { align-self: stretch; border-left: 1px solid var(--line); padding-left: 32px; font-size: 14px; line-height: 1.7; color: var(--muted); }
+.hiring-portfolio .hero-rail p + p { margin-top: 16px; }
+.hiring-portfolio .hero-rail .availability { color: var(--acid); }
+.hiring-portfolio .hero-rail .builder-note { color: var(--ink); margin-top: 24px; font-weight: 600; }
+.hiring-portfolio .hero-rail a { display: inline-block; margin-top: 24px; font-size: 14px; color: var(--ink); overflow-wrap: anywhere; }
+.hiring-portfolio .hero-rail .current-work-note { padding-top: 16px; border-top: 1px solid var(--line); }
+.hiring-portfolio .hero-rail .current-work-note a { display: inline-flex; align-items: center; min-height: 44px; margin-top: 4px; color: var(--acid); }
+.hiring-portfolio .works-section, .hiring-portfolio .about-section, .hiring-portfolio .approach-section, .hiring-portfolio .contact-section { padding: 48px 0; border-top: 1px solid var(--line); }
+.hiring-portfolio .section-headline { display: block; margin-bottom: 24px; }
+.hiring-portfolio .section-headline .section-index { width: auto; max-width: none; margin-bottom: 12px; }
+.hiring-portfolio .section-headline h2 { max-width: 30ch; }
+.hiring-portfolio .works-intro { max-width: 68ch; margin-bottom: 32px; color: var(--muted); }
+.hiring-portfolio .anchor-target { display: block; }
+.hiring-portfolio .project-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px; }
+.hiring-portfolio .project-card { min-width: 0; border: 1px solid var(--line); border-radius: 6px; background: #17221a; overflow: hidden; }
+.hiring-portfolio .project-body { display: flex; flex-direction: column; height: 100%; padding: 24px; }
+.hiring-portfolio .project-meta { margin-top: 20px; color: var(--muted); font-size: 12px; line-height: 1.5; text-transform: uppercase; font-weight: 500; }
+.hiring-portfolio .project-title { margin-top: 8px; font-size: 26px; line-height: 1.25; }
+.hiring-portfolio .project-title a { text-decoration: none; }
+.hiring-portfolio .project-title a:hover { color: var(--acid); }
+.hiring-portfolio .project-notice { margin-top: 12px; color: var(--acid); font-size: 14px; line-height: 1.5; }
+.hiring-portfolio .project-tags { display: none; }
+.hiring-portfolio .project-summary { margin-top: 16px; margin-bottom: 24px; font-size: 16px; line-height: 1.65; color: var(--muted); }
+.hiring-portfolio .project-image-link { order: -1; display: block; width: calc(100% + 48px); aspect-ratio: 16 / 10; flex: none; margin: -24px -24px 0; overflow: hidden; background: #101712; }
+.hiring-portfolio [data-slug="spotify-listen-later"] .project-image-link { background: #101112; }
+.hiring-portfolio [data-slug="agent-arcade"] .project-image-link { background: #171522; }
+.hiring-portfolio [data-slug="cinematic-digital-portfolio-experience"] .project-image-link { background: #080b09; }
+.hiring-portfolio [data-slug="vaytrion-brand"] .project-image-link { background: #e9ebe6; }
+.hiring-portfolio .project-image { width: 100%; height: 100%; object-fit: contain; }
+.hiring-portfolio .project-image[src*="vaytrion-brand/"] { padding: 24px; }
+.hiring-portfolio .project-video { display: none; }
+.hiring-portfolio .project-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; margin-top: auto; }
+.hiring-portfolio .project-link { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 0; color: var(--acid); text-decoration: none; font-size: 14px; font-weight: 600; }
+.hiring-portfolio .secondary-project-link { color: var(--muted); }
+.hiring-portfolio .project-link:hover { text-decoration: underline; }
+.hiring-portfolio .ongoing-section { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 48px; padding: 48px 0; border-top: 1px solid var(--line); }
+.hiring-portfolio .ongoing-section .section-index { margin-bottom: 12px; }
+.hiring-portfolio .ongoing-section h2 { max-width: 20ch; }
+.hiring-portfolio .ongoing-section p + p { margin-top: 16px; }
+.hiring-portfolio .ongoing-disclosure { color: var(--muted); }
+.hiring-portfolio .vaytrion-preview { grid-column: 1 / -1; min-width: 0; margin: 0; }
+.hiring-portfolio .vaytrion-preview a { display: flex; align-items: center; justify-content: center; min-height: 220px; padding: 40px; border-radius: 6px; background: #080e22; }
+.hiring-portfolio .vaytrion-preview img { width: min(100%, 600px); max-height: 180px; object-fit: contain; }
+.hiring-portfolio .vaytrion-preview figcaption { margin-top: 12px; font-size: 14px; line-height: 1.6; color: var(--muted); }
+@media (max-width: 760px) { .hiring-portfolio .vaytrion-preview a { min-height: 160px; padding: 24px; } }
+.hiring-portfolio .text-link { display: inline-block; padding: 12px 0; margin-top: 8px; color: var(--acid); font-size: 14px; }
+.hiring-portfolio .about-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: 48px; }
+.hiring-portfolio #about-copy { max-width: 60ch; font-size: 17px; line-height: 1.7; color: var(--muted); }
+.hiring-portfolio .about-panels { display: grid; gap: 24px; min-width: 0; }
+.hiring-portfolio .about-panels ul { display: grid; gap: 12px; margin: 16px 0 0; padding: 0; list-style: none; }
+.hiring-portfolio .about-panels li { font-size: 16px; line-height: 1.65; color: var(--muted); }
+.hiring-portfolio .chip-list { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 12px; }
+.hiring-portfolio .chip { font-size: 14px; line-height: 1.6; color: var(--muted); }
+.hiring-portfolio .approach-list { border-top: 1px solid var(--line); }
+.hiring-portfolio .approach-item { display: grid; grid-template-columns: 32px minmax(180px, 1fr) minmax(0, 1.8fr); grid-template-areas: "number title description"; gap: 24px; padding: 24px 0; border-bottom: 1px solid var(--line); align-items: start; }
+.hiring-portfolio .approach-number { grid-area: number; font-size: 14px; line-height: 1.6; color: var(--acid); font-weight: 600; }
+.hiring-portfolio .approach-title { grid-area: title; font-size: 17px; line-height: 1.5; font-weight: 600; }
+.hiring-portfolio .approach-description { grid-area: description; max-width: 65ch; min-width: 0; font-size: 16px; line-height: 1.65; color: var(--muted); }
+.hiring-portfolio .pg-entry { margin: 0; padding: 48px 0; border: 0; border-top: 1px solid var(--line); border-radius: 0; background: none; }
+.hiring-portfolio .pg-entry .section-index { color: var(--acid); margin-bottom: 12px; }
+.hiring-portfolio .pg-entry h2 { font-size: 34px; line-height: 1.16; margin: 0 0 20px; letter-spacing: 0; }
+.hiring-portfolio .pg-entry p:not(.section-index) { max-width: 65ch; font-size: 16px; line-height: 1.65; color: var(--muted); }
+.hiring-portfolio .pg-entry a { display: inline-flex; align-items: center; min-height: 44px; margin-top: 16px; font-size: 14px; font-weight: 600; color: var(--acid); text-decoration: underline; }
+.hiring-portfolio .contact-card { display: grid; justify-items: start; gap: 20px; border: 0; margin: 0; padding: 0; }
+.hiring-portfolio .contact-card .section-index { margin-bottom: -8px; }
+.hiring-portfolio .contact-card h2 { font-size: 34px; }
+.hiring-portfolio #contact-copy { max-width: 65ch; font-size: 16px; color: var(--muted); }
+.hiring-portfolio .contact-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.hiring-portfolio .contact-actions a { display: inline-flex; align-items: center; justify-content: center; padding: 10px 16px; min-height: 44px; border: 1px solid var(--line); border-radius: 4px; text-decoration: none; font-size: 14px; font-weight: 500; }
+.hiring-portfolio .contact-actions a:hover { color: #101712; background: var(--acid); }
+.hiring-portfolio .site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; padding: 24px 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+@media (max-width: 1000px) {
+  body.hiring-portfolio { --gutter: 24px; }
+  .hiring-portfolio .portfolio-header { padding-inline: 24px; }
+  .hiring-portfolio .hero-section { gap: 32px; }
+  .hiring-portfolio #hero-title { font-size: clamp(34px, 4.4vw, 44px); }
+  .hiring-portfolio .hero-rail { padding-left: 24px; }
+  .hiring-portfolio .about-grid, .hiring-portfolio .ongoing-section { grid-template-columns: minmax(0,1fr); gap: 24px; }
+  .hiring-portfolio .about-panels { grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr); gap: 32px; }
+  .hiring-portfolio .approach-item { grid-template-columns: 24px minmax(0,1fr); grid-template-areas: "number title" ". description"; gap: 8px 16px; }
+  .hiring-portfolio .project-grid { gap: 24px; }
+}
+@media (max-width: 900px) {
+  .hiring-portfolio .site-nav { display: none; }
+  .hiring-portfolio .hamburger { display: flex; }
+  .hiring-portfolio .portfolio-header { min-height: 76px; padding-block: 12px; }
+}
+@media (max-width: 760px) {
+  body.hiring-portfolio { --gutter: 20px; }
+  .hiring-portfolio .portfolio-header { min-height: 72px; padding: 12px 20px; }
+  .hiring-portfolio section[id], .hiring-portfolio .anchor-target { scroll-margin-top: 88px; }
+  .hiring-portfolio .hero-section { grid-template-columns: minmax(0,1fr); gap: 24px; padding: 32px 0; }
+  .hiring-portfolio #hero-title { font-size: clamp(26px, 8.4vw, 38px); }
+  .hiring-portfolio .hero-positioning { font-size: 16px; margin-top: 20px; }
+  .hiring-portfolio .hero-rail { padding: 24px 0 0; border: 0; border-top: 1px solid var(--line); }
+  .hiring-portfolio .hero-rail .builder-note, .hiring-portfolio .hero-rail .builder-note + p { display: none; }
+  .hiring-portfolio .hero-rail a { margin-top: 16px; }
+  .hiring-portfolio h2, .hiring-portfolio .pg-entry h2, .hiring-portfolio .contact-card h2 { font-size: 28px; }
+  .hiring-portfolio .works-section, .hiring-portfolio .about-section, .hiring-portfolio .approach-section, .hiring-portfolio .contact-section, .hiring-portfolio .ongoing-section, .hiring-portfolio .pg-entry { padding: 32px 0; }
+  .hiring-portfolio .project-grid, .hiring-portfolio .about-panels { grid-template-columns: minmax(0,1fr); }
+  .hiring-portfolio .project-body { padding: 20px; }
+  .hiring-portfolio .project-title { font-size: 24px; }
+  .hiring-portfolio .project-image-link { width: calc(100% + 40px); margin: -20px -20px 0; }
+  .hiring-portfolio #about-copy { font-size: 16px; }
+  .hiring-portfolio .approach-title { font-size: 17px; }
+  .hiring-portfolio .site-footer { padding: 24px 20px; }
+}
+.hiring-portfolio .experience-section { padding: 48px 0; border-top: 1px solid var(--line); }
+.hiring-portfolio .experience-list { list-style: none; padding: 0; margin: 0; }
+.hiring-portfolio .experience-entry { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 32px; padding: 24px 0; border-bottom: 1px solid var(--line); }
+.hiring-portfolio .experience-entry:first-child { padding-top: 0; }
+.hiring-portfolio .experience-date { color: var(--muted); font-size: 14px; line-height: 1.7; padding-top: 2px; }
+.hiring-portfolio .experience-detail { min-width: 0; }
+.hiring-portfolio .experience-detail h3 { font-size: 20px; line-height: 1.4; }
+.hiring-portfolio .experience-role { font-size: 16px; line-height: 1.6; margin-top: 8px; }
+.hiring-portfolio .experience-scope { max-width: 70ch; color: var(--muted); font-size: 16px; line-height: 1.7; margin-top: 8px; }
+.hiring-portfolio .experience-link { display: inline-flex; align-items: center; min-height: 44px; margin-top: 4px; font-size: 14px; color: var(--acid); }
+@media (max-width: 760px) {
+  .hiring-portfolio .experience-section { padding: 32px 0; }
+  .hiring-portfolio .experience-entry { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .hiring-portfolio .experience-date { padding-top: 0; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .hiring-portfolio *, .hiring-portfolio *::before, .hiring-portfolio *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

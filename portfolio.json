@@ -2,12 +2,12 @@
   "profile": {
     "name": "Joel Jojy",
     "initials": "JJ",
-    "role": "Product Designer + Design Engineer",
-    "headline": "I design and ship AI-ready product interfaces.",
-    "intro": "UI/UX designer and frontend builder with 4+ years across SaaS, cybersecurity, hospitality, ecommerce, and portfolio experiences. Open to fully remote product design, UI/UX, and design engineering roles across Europe, UAE, India, and global teams.",
-    "currentFocus": "Available for remote product design and design engineering roles",
+    "role": "Product Designer",
+    "headline": "Complex workflows. Clear experiences.",
+    "intro": "4+ years across SaaS, fintech, cybersecurity, ecommerce, and hospitality. Based in India, working with teams across borders.",
+    "currentFocus": "Open to remote Product Designer roles",
     "email": "joeljojy10@gmail.com",
-    "resume": "./assets/resume/Joel_Jojy_Design_Engineer_Resume.docx"
+    "resume": "./assets/resume/Joel_Jojy_Product_Designer_Resume.pdf"
   },
   "stats": [
     {
@@ -24,13 +24,13 @@
     }
   ],
   "about": {
-    "heading": "I turn ambiguous product problems into usable flows, polished UI systems, and frontend that can actually ship.",
-    "copy": "My sweet spot is the space between product design and implementation: mapping messy workflows, designing interaction systems, prototyping fast, and using AI coding tools to move from Figma-level intent to live product surfaces.",
+    "heading": "From product intent to working interface.",
+    "copy": "I work across product flows, interaction design, visual systems, and implementation. My computer science background helps me collaborate with engineers and carry design decisions into working frontend experiences.",
     "focus": [
       "Product design for SaaS, AI-native tools, dashboards, and service experiences.",
       "UX flows, information architecture, interaction states, and visual systems.",
       "Frontend implementation with React, modern CSS, responsive layouts, and AI-assisted development.",
-      "Agent-ready documentation: design rules, reusable components, and patterns teams can keep consistent."
+      "Design documentation, developer collaboration, and reusable component patterns."
     ],
     "tools": [
       "Figma",
@@ -49,24 +49,42 @@
   },
   "approach": [
     {
-      "title": "Clarify the product job",
-      "copy": "I start with the outcome, user pressure, business goal, and constraints, then turn that into the smallest useful product decision."
+      "title": "Start with the client’s constraints",
+      "copy": "Cafe Meadows had a limited technology budget. I proposed spreadsheet-based menu management; the delivered setup uses Google Sheets and Netlify."
     },
     {
-      "title": "Map flows and edge cases",
-      "copy": "I design the route through the product, including empty states, approvals, errors, recovery, and the small moments that make tools feel trustworthy."
+      "title": "Make decisions visible",
+      "copy": "Zomato Party separates a guest request, host approval and bill review. Each step has a distinct meaning in the prototype."
     },
     {
-      "title": "Prototype and ship",
-      "copy": "I move quickly from interface direction to responsive prototypes or frontend-ready implementation, using AI tools as leverage while keeping design judgment human."
+      "title": "Build and inspect the experience",
+      "copy": "Inspire Media connects gallery and category-list browsing to shared collections. I carried the design through the working frontend."
     },
     {
-      "title": "Systemize the result",
-      "copy": "I convert the best decisions into reusable components, interaction rules, and documentation that help teams and agents produce consistent work."
+      "title": "Define states and the next test",
+      "copy": "Listen Later distinguishes saved intent from listening progress. The case study documents the states and the recognition questions that still need testing."
     }
   ],
-  "worksIntro": "Selected work focused on product thinking, interface craft, frontend delivery, and NDA-safe proof where private product surfaces cannot be shown.",
+  "worksIntro": "Client projects, independent products and clearly labelled concepts. Explore my contribution and the decisions behind each.",
   "projects": [
+    {
+      "title": "Haptic Walking Guidance",
+      "type": "Mobile Navigation Feature Concept",
+      "year": "2026",
+      "tags": [
+        "Product Design",
+        "UX/UI",
+        "Interaction Design",
+        "Motion"
+      ],
+      "summary": "A walking-navigation concept using four vibration patterns, with a cue tutorial and access to visual and audio directions.",
+      "image": "./case-studies/haptic-walking-guidance/media/overview.jpg",
+      "link": "./case-studies/haptic-walking-guidance/",
+      "secondaryLink": "./case-studies/haptic-walking-guidance/media/haptic-walking-walkthrough.mp4",
+      "secondaryLabel": "Watch feature walkthrough",
+      "notice": "Independent design exploration",
+      "slug": "haptic-walking-guidance"
+    },
     {
       "title": "Spotify Listen Later",
       "type": "Mobile + Web Feature Concept",
@@ -77,7 +95,7 @@
         "Interaction Design",
         "Motion"
       ],
-      "summary": "A personal shelf for albums and songs worth a proper listen. An exploration of quick saving, familiar Spotify controls, listening progress and clear saved-versus-listened states across mobile and web.",
+      "summary": "A mobile and web concept for saving music for later, with distinct saved, in-progress and listened states.",
       "image": "./case-studies/spotify-listen-later/media/overview.jpg",
       "link": "./case-studies/spotify-listen-later/",
       "secondaryLink": "./case-studies/spotify-listen-later/media/listen-later-walkthrough-4k.mp4",
@@ -95,7 +113,7 @@
         "Interactive Prototype",
         "Motion"
       ],
-      "summary": "A party ordering concept inspired by Spotify Jam: guests choose food, the host approves and pays, and everyone follows their orders. Explore the case study, interactive prototype, UI exports and video.",
+      "summary": "A working group-ordering concept separating guest requests, host approvals, bill review and restaurant-level tracking.",
       "image": "./case-studies/zomato-party/media/overview.jpg",
       "link": "./case-studies/zomato-party/",
       "secondaryLink": "./case-studies/zomato-party/media/zomato-party-walkthrough-1080p.mp4",
@@ -113,33 +131,32 @@
         "Design System",
         "Motion"
       ],
-      "summary": "An 8-bit activity platform that turns AI agent sessions and token usage into a playful record of progress. Designed and built with personal agent crews, community discovery, role badges, milestone trophies, and optional sharing that keeps project details private.",
-      "image": "./assets/featured/agent-arcade.png",
+      "summary": "Designed and built an AI activity product with agent profiles, reviewed usage imports and optional sharing.",
+      "image": "./assets/featured/agent-arcade-interface.jpg",
       "media": "./assets/featured/agent-arcade-design-showcase.mp4",
-      "link": "https://agent-arcade.onrender.com/",
+      "link": "./case-studies/agent-arcade/",
       "secondaryLink": "./assets/featured/agent-arcade-design-showcase.mp4",
       "secondaryLabel": "Watch design showcase",
-      "notice": "Big brains. Pixel gains.",
+      "notice": "Independent product / Design & development",
       "slug": "agent-arcade"
     },
     {
-      "title": "Vaytrion / Aegis Graph",
-      "type": "Cybersecurity SaaS",
+      "title": "Vaytrion Technologies",
+      "type": "Logo & Brand Assets",
       "year": "2026",
       "tags": [
         "Product Design",
-        "Design Engineering",
-        "AI Security",
-        "NDA"
+        "Brand Identity",
+        "Frontend Implementation",
+        "Motion"
       ],
-      "summary": "Designing the product experience for Aegis Graph, Vaytrion's cloud security remediation platform that maps blast radius, fixes safe misconfigurations, and explains every decision with an audit trail. Detailed product screens are under NDA until seed funding, so the public website is the current showcase.",
-      "image": "./assets/featured/aegis-graph-preview.png",
-      "media": "./assets/featured/aegis-graph-preview.mp4",
-      "link": "https://vaytrion.com/",
-      "secondaryLink": "https://vaytrion.com/",
-      "secondaryLabel": "Public website",
-      "notice": "Private product work under NDA",
-      "slug": "vaytrion-aegis-graph"
+      "summary": "Logo variants, compact symbols, colour and typography guidance, and company-page assets for a consistent identity.",
+      "image": "./case-studies/vaytrion-brand/media/horizontal-primary.svg",
+      "link": "./case-studies/vaytrion-brand/",
+      "secondaryLink": "./case-studies/vaytrion-brand/media/identity-motion.mp4?v=2",
+      "secondaryLabel": "Watch brand film",
+      "notice": "Client work / Logo & brand assets",
+      "slug": "vaytrion-brand"
     },
     {
       "title": "Inspire Media",
@@ -151,12 +168,12 @@
         "Motion",
         "Cloudflare"
       ],
-      "summary": "A minimal photography and film portfolio for a Dubai studio. Designed and developed in one day, with an exploratory gallery, synchronised category list, shared collection browsing and studio contact details.",
+      "summary": "Designed and developed a Dubai studio’s photography and film portfolio, with gallery and category browsing leading to shared collections.",
       "image": "./case-studies/inspire-media/media/hero-list.jpg",
       "link": "./case-studies/inspire-media/",
       "secondaryLink": "https://inspire-media.pages.dev/",
       "secondaryLabel": "Visit website",
-      "notice": "Design & development · One-day project",
+      "notice": "Client project / UI/UX design & development",
       "slug": "inspire-media"
     },
     {
@@ -169,12 +186,12 @@
         "Brand Identity",
         "B2B"
       ],
-      "summary": "Bringing an offline agritech identity online. Website design shaped by the logo, packaging colours and farming illustrations, with a journey from brand discovery to product enquiry.",
+      "summary": "I translated the existing packaging and logo into the website theme and navigation, connecting product discovery to enquiry.",
       "image": "./case-studies/mahameru/media/overview.jpg",
       "link": "./case-studies/mahameru/",
       "secondaryLink": "https://maha-meru.com/",
       "secondaryLabel": "Visit website",
-      "notice": "Website design · Two-week design timeline",
+      "notice": "Client project / Website design",
       "slug": "mahameru-innovations"
     },
     {
@@ -187,12 +204,12 @@
         "Responsive Web",
         "Hospitality"
       ],
-      "summary": "A branded digital menu built around the café's drive-through workflow. Food discovery, item codes for the waiter-to-kitchen handoff, and familiar menu updates through Google Sheets. Designed, developed and launched in three days.",
+      "summary": "Designed, developed and launched in three days: a drive-through menu with staff item codes and Google Sheets content updates.",
       "image": "./case-studies/cafe-meadows/media/overview.jpg",
       "link": "./case-studies/cafe-meadows/",
       "secondaryLink": "https://fabulous-gaufre-39c385.netlify.app/",
       "secondaryLabel": "Visit live menu",
-      "notice": "Design & development · Three-day delivery",
+      "notice": "Client project / Design, development & launch",
       "slug": "cafe-meadows"
     },
     {
@@ -204,13 +221,19 @@
         "Frontend",
         "Interaction Design"
       ],
-      "summary": "A designed and developed portfolio experience with cinematic pacing, atmospheric interaction, and a visual rhythm built around frames rather than a standard scroll page.",
+      "summary": "UI/UX and frontend for a Dubai-based photographer and creative director. He supplied the media and direction; we reviewed through calls and live previews.",
       "image": "./assets/work-thumbnails/2.png",
       "link": "https://bebattobenny.github.io/",
       "slug": "cinematic-digital-portfolio-experience"
     }
   ],
   "caseStudies": [
+    {
+      "title": "Haptic Walking Guidance",
+      "copy": "Look up. Walk on. A Google Maps walking-navigation concept that translates directions into four distinct vibration patterns. Explore the personal observation, first-time learning flow, interactive cue demonstration, four UI screens and feature walkthrough.",
+      "link": "./case-studies/haptic-walking-guidance/",
+      "label": "Explore the case study"
+    },
     {
       "title": "Spotify Listen Later",
       "copy": "Save now. Listen later. A mobile and web feature concept with a quick-save clock, familiar menus, a dedicated library collection, horizontal progress bars and clear listening states. Explore the design decisions, UI boards and 4K walkthrough.",
@@ -243,28 +266,28 @@
     },
     {
       "title": "Mahameru Innovations",
-      "copy": "Rooted in the brand. Built for discovery. A website design case study covering logo-inspired navigation, packaging colours, farming illustrations, client feedback and the product-enquiry journey. Includes desktop and mobile screens, the live website and Figma design file.",
+      "copy": "Rooted in the brand. Built for discovery. My proposal translated the existing packaging into the website theme and the logo into navigation, connecting product discovery to enquiry. Includes desktop and mobile screens, the live website and Figma design file.",
       "link": "./case-studies/mahameru/",
       "label": "Read case study"
     },
     {
-      "title": "Aegis Graph NDA-safe product story",
-      "copy": "Public-facing description only: cloud security remediation, graph-based blast-radius decisions, approval states, rollback, and plain-English audit trails. Screens and flows stay private until Vaytrion can share them.",
-      "link": "https://vaytrion.com/",
-      "label": "View public site"
+      "title": "Vaytrion logo & brand assets",
+      "copy": "Completed logo design, variants, identity guidance and company-page assets for Vaytrion Technologies.",
+      "link": "./case-studies/vaytrion-brand/",
+      "label": "Explore the brand work"
     }
   ],
   "contact": {
-    "heading": "Hiring for product design, UI/UX, or design engineering?",
-    "copy": "I am looking for fully remote roles with teams building SaaS, AI-native tools, dashboards, creative platforms, and product-led web experiences.",
+    "heading": "Let's talk product.",
+    "copy": "Open to remote Product Designer roles with SaaS, AI, fintech, and enterprise teams across Europe, UAE, India, and globally. Available for permanent and contract opportunities.",
     "links": [
       {
         "label": "Email",
         "url": "mailto:joeljojy10@gmail.com"
       },
       {
-        "label": "Resume",
-        "url": "./assets/resume/Joel_Jojy_Design_Engineer_Resume.docx"
+        "label": "Resume PDF",
+        "url": "./assets/resume/Joel_Jojy_Product_Designer_Resume.pdf"
       },
       {
         "label": "LinkedIn",
