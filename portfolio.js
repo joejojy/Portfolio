@@ -16,7 +16,7 @@ const fallbackPortfolio = {
     role: "Product Designer",
     headline: "Complex workflows. Clear experiences.",
     intro: "4+ years across SaaS, fintech, cybersecurity, ecommerce, and hospitality. Product design through to frontend delivery.",
-    currentFocus: "Open to remote product work",
+    currentFocus: "Open to permanent and contract roles, remote work and relocation",
     email: "joeljojy10@gmail.com",
     resume: "./assets/resume/Joel_Jojy_Product_Designer_Resume.pdf"
   },
@@ -44,7 +44,7 @@ const fallbackPortfolio = {
   caseStudies: [],
   contact: {
     heading: "Let's make the next interface feel obvious.",
-    copy: "For freelance work, product design roles, or collaboration notes, send a message.",
+    copy: "Currently based in India. Open to permanent or contract Product Designer and UI/UX roles, remote work, and relocation for onsite or hybrid opportunities in India, the UAE, Singapore, Europe and the USA.",
     links: [
       { label: "Email me", url: "https://mail.google.com/mail/?view=cm&fs=1&to=joeljojy10@gmail.com" },
       { label: "LinkedIn", url: "https://www.linkedin.com/in/joel-jojy-150246195/" },
