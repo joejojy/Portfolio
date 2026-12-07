@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
+<title>Prototype access</title>
+<style>body{margin:0;min-height:100svh;display:grid;place-items:center;background:#edeeeb;color:#172329;font:16px/1.5 system-ui,sans-serif}main{padding:24px}h1,p{margin:0 0 8px}</style>
+<main><h1>Prototype access</h1><p id="message">Open the prototype link in the assignment PDF.</p></main>
+<script>
+const token = location.hash.slice(1);
+if (/^[A-Za-z0-9_-]{43}$/.test(token)) openPreview(token);
+async function openPreview(token) {
+  const message = document.getElementById("message");
+  message.textContent = "Opening the prototype…";
+  try {
+    const bytes = Uint8Array.from(atob(token.replaceAll("-","+").replaceAll("_","/")+"="),c=>c.charCodeAt(0));
+    const key = await crypto.subtle.importKey("raw",bytes,"AES-GCM",false,["decrypt"]);
+    const parts = await Promise.all(Array.from({length:7},async(_,index)=>{
+      const result = await fetch("part-"+index+".bin");
+      if (!result.ok) throw Error("Unavailable");
+      return result.arrayBuffer();
+    }));
+    const packed = new Uint8Array(await new Blob(parts).arrayBuffer());
+    const payload = await crypto.subtle.decrypt({name:"AES-GCM",iv:packed.subarray(0,12)},key,packed.subarray(12));
+    const stream = new Blob([payload]).stream().pipeThrough(new DecompressionStream("gzip"));
+    const html = await new Response(stream).text();
+    document.open();
+    document.write(html);
+    document.close();
+  } catch {
+    message.textContent = "Use the complete prototype link in the assignment PDF.";
+  }
+}
+</script></html>
