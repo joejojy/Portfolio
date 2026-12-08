@@ -3,7 +3,7 @@
 <meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer">
 <title>Prototype access</title>
 <style>body{margin:0;min-height:100svh;display:grid;place-items:center;background:#edeeeb;color:#172329;font:16px/1.5 system-ui,sans-serif}main{padding:24px}h1,p{margin:0 0 8px}</style>
-<main><h1>Prototype access</h1><p id="message">Open the prototype link in the assignment PDF.</p></main>
+<main><h1>Prototype access</h1><p id="message" role="status">Open the prototype link in the assignment PDF.</p></main>
 <script>
 const token = location.hash.slice(1);
 if (/^[A-Za-z0-9_-]{43}$/.test(token)) openPreview(token);
@@ -30,3 +30,4 @@ async function openPreview(token) {
   }
 }
 </script></html>
+
