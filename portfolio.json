@@ -68,6 +68,24 @@
   "worksIntro": "Client projects, independent products and clearly labelled concepts. Explore my contribution and the decisions behind each.",
   "projects": [
     {
+      "title": "Spotify B-Side",
+      "type": "Mobile Feature Concept",
+      "year": "2026",
+      "tags": [
+        "Product Design",
+        "Interaction Design",
+        "Motion",
+        "Frontend"
+      ],
+      "summary": "Open a gatefold sleeve to read about another song while the current track keeps playing.",
+      "image": "./assets/playground/b-side-gatefold-thumb.jpg",
+      "link": "./case-studies/b-side.html",
+      "secondaryLink": "./case-studies/b-side.mp4",
+      "secondaryLabel": "Watch feature walkthrough",
+      "notice": "Independent design exploration",
+      "slug": "spotify-b-side"
+    },
+    {
       "title": "Haptic Walking Guidance",
       "type": "Mobile Navigation Feature Concept",
       "year": "2026",
@@ -228,6 +246,12 @@
     }
   ],
   "caseStudies": [
+    {
+      "title": "Spotify B-Side",
+      "copy": "Open a gatefold sleeve to read about another song while the current track keeps playing.",
+      "link": "./case-studies/b-side.html",
+      "label": "Explore the case study"
+    },
     {
       "title": "Haptic Walking Guidance",
       "copy": "Look up. Walk on. A Google Maps walking-navigation concept that translates directions into four distinct vibration patterns. Explore the personal observation, first-time learning flow, interactive cue demonstration, four UI screens and feature walkthrough.",
