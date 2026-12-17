@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spotify B-Side | Joel Jojy</title>
+  <meta name="description" content="A Spotify mobile concept by Joel Jojy. Open a gatefold sleeve to read about another song while your music keeps playing.">
+  <meta property="og:title" content="Spotify B-Side — Curiosity shouldn't interrupt the music.">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://joejojy.github.io/Portfolio/assets/playground/b-side-gatefold.png">
+  <meta name="theme-color" content="#101411">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./spotify-listen-later/study.css">
+  <link rel="stylesheet" href="./reading.css?v=2">
+  <style>
+    .film {display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,350px);align-items:center;gap:7%;padding:40px 7%;background:#080b09;border:1px solid var(--line);border-radius:18px}
+    .film video {width:100%;aspect-ratio:9/16;border-radius:18px}
+    .film p:not(.eyebrow) {color:var(--muted)}
+    .film .button {margin-top:8px}
+    .screen-grid figcaption {padding:16px 20px}
+    .screen-grid a {display:block}
+    .hero h1 span {color:var(--green)}
+    @media(max-width:740px){.film{grid-template-columns:1fr;padding:20px;gap:28px}.film video{max-width:330px;margin:auto}.screen-grid figcaption{padding:14px}}
+  </style>
+</head>
+<body class="landscape-study">
+  <a class="skip" href="#story">Skip to case study</a>
+  <header class="site-head"><a class="brand" href="../">JJ<span>Joel Jojy</span></a><a href="../#works">Back to work ↗</a></header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">PRODUCT DESIGN / MOBILE / 2026</p>
+      <h1>Spotify B-Side<span>Curiosity shouldn't interrupt the music.</span></h1>
+      <p class="intro">I wanted to read about a song I’d just found without cutting short the one I was listening to. The idea came from a record store.</p>
+      <div class="actions"><a class="button primary" href="./b-side-demo.html">Try the prototype ↗</a><a class="button" href="#walkthrough">Watch the walkthrough ↓</a><a class="text-link" href="#interface">Explore the UI ↓</a></div>
+      <a href="../assets/playground/b-side-gatefold.png"><img class="overview" src="../assets/playground/b-side-gatefold.png" width="1800" height="1125" alt="Three stages of Four Tet’s Sixteen Oceans sleeve opening to reveal the story of Baby. Daft Punk stays in the mini-player."></a>
+      <div class="facts"><p><span>MY CONTRIBUTION</span>Concept, interaction design, UI and frontend</p><p><span>DELIVERABLES</span>Mobile prototype, UI boards and motion walkthrough</p><p><span>STATUS</span>Independent design exploration</p></div>
+    </section>
+    <aside class="decision-brief" aria-label="Project decisions">
+      <h2>One song playing. Another in your hands.</h2>
+      <dl>
+        <div><dt>Starting point</dt><dd>In the version of Spotify I used, I found About the song by scrolling down in Now Playing. That worked until I wanted to read about a different track.</dd></div>
+        <div><dt>What I changed</dt><dd>I put About the song first in the track’s three-dot menu. The artwork opens to reveal the notes, with the current track still visible below.</dd></div>
+        <div><dt>What I removed</dt><dd>My first prototype had a Record Shelf. Removing it meant a passing question no longer came with a decision about what to save.</dd></div>
+      </dl>
+    </aside>
+    <div id="story" class="story">
+      <section class="story-row"><p class="eyebrow">01 / THE OBSERVATION</p><div>
+        <h2>What do you do while a record plays?</h2>
+        <p>Imagine taking a few records into a listening room. You put one on, pick up another and open the sleeve. You can spend a whole song reading the credits on a completely different album.</p>
+        <p>That small freedom was what I missed on my phone. If I’m halfway through a track and come across Four Tet’s <em>Baby</em>, I might just want to know whose voice I’m hearing on that recording.</p>
+      </div></section>
+      <section id="walkthrough">
+        <div class="film"><div>
+          <p class="eyebrow">02 / THE WALKTHROUGH</p><h2>Keep an eye on the mini-player.</h2>
+          <p>In the film, <em>Afterglow</em> is playing. I browse to <em>Baby</em>, open its menu and read about Ellie Goulding’s vocal. When I close the sleeve, I’m back on the same row and the beat has carried on.</p>
+          <p class="note">14.5 seconds · Original music and sound design</p>
+          <a class="button" href="./b-side.mp4">Open the film ↗</a>
+        </div><video controls playsinline preload="metadata" aria-label="B-Side gatefold walkthrough with instrumental music and no dialogue" src="./b-side.mp4#t=0.1"></video></div>
+      </section>
+      <section id="interface"><p class="eyebrow">03 / FINDING THE ENTRY POINT</p>
+        <h2>I took the shelf out of the record store.</h2>
+        <p class="section-intro">I’d carried the analogy too far. I built a place to collect albums, then tried the simplest task again. Could I read a story from the song menu and leave? In one path, the menu still offered a shelf but no direct way to read.</p>
+        <p class="section-intro">I moved the action to the song itself. The line beneath it, “Read without playing”, answers the question I’d have before I tapped.</p>
+        <div class="screen-grid"><figure><a href="../assets/playground/b-side-menu.png"><img loading="lazy" width="1800" height="1125" src="../assets/playground/b-side-menu.png" alt="Home and the menu for Baby with About the song above Go to album and Add to queue."></a><figcaption>01 / The menu opens from the track row. Reading leaves the queue and Liked Songs alone.</figcaption></figure></div>
+      </section>
+      <section><p class="eyebrow">04 / THE INTERACTION</p>
+        <h2>Why a gatefold?</h2>
+        <p class="section-intro">My first animation turned the cover over like a card. Once it flipped, the artwork disappeared. With a gatefold, both edges of the artwork stay in view. Even halfway through a story, I can still see which record I’m holding.</p>
+        <div class="screen-grid"><figure><a href="../assets/playground/b-side-notes.png"><img loading="lazy" width="1800" height="1125" src="../assets/playground/b-side-notes.png" alt="Two liner notes about Baby, with a source link, story arrows and the current song visible below."></a><figcaption>02 / Swipe through the notes, follow the source or fold the sleeve back up.</figcaption></figure></div>
+        <div class="decision-grid"><article><h3>Open it automatically</h3><p>Choosing About the song already says what you want to do. The panels open on their own. With reduced motion enabled, the notes appear immediately.</p></article>
+        <article><h3>Let the listener take over</h3><p>Drag an edge to fold the sleeve, or use the buttons. A swipe through the centre changes the story. Closing the view restores the browsing position.</p></article></div>
+      </section>
+      <section class="story-row"><p class="eyebrow">05 / REVIEW &amp; NEXT STEPS</p><div>
+        <h2>Would you trust that first tap?</h2>
+        <p>I checked the flow from Home, Search, album pages, Your Library and Now Playing. In the prototype, reading preserved the active track, play or pause state, queue and saved songs. I also checked the notes on a 320-pixel-wide screen.</p>
+        <p>That tells me the interaction works. I still want to know whether someone would find it unaided. I’d hide the first-use hint, ask listeners to find the vocalist on <em>Baby</em> while another song plays, and watch where they tap first.</p>
+        <p class="note">The prototype uses five sample tracks and simulated playback. The film uses an original soundtrack. This concept has no Spotify integration or measured listener outcomes.</p>
+        <div class="actions"><a class="button primary" href="./b-side-demo.html">Try B-Side ↗</a><a class="text-link" href="../#playground">Explore Playground ↗</a></div>
+      </div></section>
+    </div>
+    <footer><a href="../#works">← More work by Joel Jojy</a><p>Independent concept. Unaffiliated with Spotify. Album artwork and brand names belong to their respective owners.</p></footer>
+  </main>
+</body>
+</html>
