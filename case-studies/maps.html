@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Google Maps — Transportation Super App | Joel Jojy</title>
+  <meta name="description" content="A Google Maps concept by Joel Jojy. Compare and book a door-to-door trip from Directions.">
+  <meta property="og:title" content="What if Google Maps became a transportation super app?">
+  <meta property="og:type" content="article">
+  <meta property="og:image" content="https://joejojy.github.io/Portfolio/case-studies/maps-overview.jpg">
+  <meta name="theme-color" content="#101411">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./spotify-listen-later/study.css">
+  <link rel="stylesheet" href="./reading.css?v=2">
+  <style>:root{--green:#83e3d5;--bg:#0b1517;--ink:#f3faf9;--muted:#acbfbe}.story img{width:100%;border-radius:18px;margin-top:32px}.film video{height:auto}
+    .film {display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,350px);align-items:center;gap:7%;padding:40px 7%;background:#080b09;border:1px solid var(--line);border-radius:18px}
+    .film video {width:100%;aspect-ratio:4/5;border-radius:18px}
+    .film p:not(.eyebrow) {color:var(--muted)}
+    .film .button {margin-top:8px}
+    .screen-grid figcaption {padding:16px 20px}
+    .screen-grid a {display:block}
+    .hero h1 span {color:var(--green)}
+    @media(max-width:740px){.film{grid-template-columns:1fr;padding:20px;gap:28px}.film video{max-width:330px;margin:auto}.screen-grid figcaption{padding:14px}}
+  </style>
+</head>
+<body class="landscape-study">
+  <a class="skip" href="#story">Skip to case study</a>
+  <header class="site-head"><a class="brand" href="../">JJ<span>Joel Jojy</span></a><a href="../#works">Back to work ↗</a></header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">PRODUCT DESIGN / MOBILE / 2026</p>
+      <h1>Google Maps<span>What if I could book the whole trip?</span></h1>
+<p class="intro">I asked Maps how to get from Kochi to Cubbon Park. Somewhere between comparing flights and booking two cabs, I became my own travel agent.</p>
+<div class="actions"><a class="button primary" href="./maps-demo.html">Try the prototype ↗</a><a class="button" href="#walkthrough">Watch the walkthrough ↓</a><a class="text-link" href="#interface">Explore the UI ↓</a></div>
+<a href="./maps-overview.jpg"><img class="overview" src="./maps-overview.jpg" width="1800" height="1125" alt="Compare trips in Directions, three door-to-door options and one confirmed itinerary with both cabs."></a>
+<div class="facts"><p><span>MY CONTRIBUTION</span>Product design, prototyping and motion</p><p><span>DELIVERABLES</span>Interactive Android concept and film</p><p><span>STATUS</span>Independent design exploration</p></div></section>
+<aside class="decision-brief"><h2>My flight takes 65 minutes. My trip takes five hours.</h2><dl>
+<div><dt>6 am · Kochi</dt><dd>Uber Go picks me up at home. The first ₹550 of my trip gets me to the airport.</dd></div>
+<div><dt>8.30 am · COK → BLR</dt><dd>My ₹4,900 flight lands at 9.35 am. I still have to get to Cubbon Park.</dd></div>
+<div><dt>10 am · Bengaluru</dt><dd>An Ola Mini costs ₹425. I reach the park at 11 am. Now I have two useful numbers to compare with a bus or train. Five hours and ₹5,875.</dd></div>
+</dl></aside>
+<div id="story" class="story">
+<section class="story-row"><p class="eyebrow">01 / THE ENTRY POINT</p><div><h2>Where would I look for a ticket?</h2>
+<p>I sketched a separate Book tab. Then I tried putting bookings beside driving and walking. Both ideas made me stop and decide how I wanted to travel before I knew what my choices were.</p>
+<p>In the version I kept, I enter my destination once. Directions still shows driving, two-wheelers, transit and walking. Next to Avoid tolls, a new <strong>Compare trips</strong> chip uses the two places I’ve already entered.</p>
+<p>The trade-off is visibility. A small chip keeps everyday navigation familiar, but it’s also easy to miss.</p></div></section>
+<section id="walkthrough"><div class="film"><div><p class="eyebrow">02 / THE WALKTHROUGH</p><h2>Follow the destination pin.</h2><p>The same destination carries through the route search, the choice of transport and checkout. Watch what happens to the total when I choose a different cab for the last leg.</p><p class="note">38 seconds · Original music and motion</p><a class="button" href="./maps.mp4">Open the film ↗</a></div><video controls playsinline preload="metadata" aria-label="Google Maps transportation super app concept, with music and no dialogue" src="./maps.mp4#t=0.1"></video></div></section>
+<section id="interface" class="story-row"><p class="eyebrow">03 / COMPARISON</p><div><h2>What if a friend picks me up?</h2>
+<p>The flight option starts at ₹5,850 with two Uber rides. I can swap the second one for Ola, adding ₹25. If a friend is meeting me, I choose <strong>Arrange myself</strong>. The total drops to ₹5,450.</p>
+<p>That choice changed how I designed the receipt. My first confirmation screen had a lovely big button to view a flight ticket. It couldn’t answer a much simpler question. Who’s picking me up?</p>
+<p>I split <strong>Your trip</strong> into three legs. Each booked ride gets a pickup point, time and reference. I can see when to expect driver details. A ride I’m arranging myself stays visible so I know what’s still mine to handle.</p></div></section>
+<section><p class="eyebrow">04 / TRIP SYNC</p><h2>My plane is late. Is my cab still coming?</h2><p class="section-intro">I tried breaking the itinerary with a two-hour delay. My 10 am pickup was now scheduled for an hour and a half before I landed.</p>
+<a href="./maps-pickup.jpg"><img loading="lazy" width="1800" height="1125" src="./maps-pickup.jpg" alt="Choose Ola, receive an Android alert when the flight is delayed, then review a proposed switch to Uber with a ₹35 refund."></a>
+<p class="note">From left to right · Choosing the airport ride, getting an alert with Maps closed and reviewing a replacement. Tap to enlarge.</p></section>
+<section class="story-row"><p class="eyebrow">05 / PERMISSION</p><div><h2>Would I switch for ₹35?</h2>
+<p>With flexible pickup, Trip Sync can move my ride to 25 minutes after landing if the provider and price stay the same. I can also keep a fixed time or request a ride when I’m ready.</p>
+<p>In this example, Ola can’t make the new time. Uber can, for ₹390. The Android notification opens a sheet with the new pickup point, time and refund. Even though it’s cheaper, the switch waits for my approval. I might have picked Ola for a reason.</p>
+<p>What if I’m still in the air? Automatic cancellation is a separate choice at checkout, off by default. It only applies if the ride is unusable, I haven’t replied and cancellation is still free.</p></div></section>
+<section class="story-row"><p class="eyebrow">06 / NEXT TEST</p><div><h2>Can someone find it without a hint?</h2><p>I’d start people on the map and ask them to reach Cubbon Park by noon. I’d watch where they tap first, then ask them to tell me the full cost and who’s picking them up. After the delay alert, I’d ask which cab they think is actually booked.</p><p class="note">This is a simulated booking flow. Prices, providers, payments and notifications are illustrative. There are no live integrations or measured user outcomes.</p>
+<div class="actions"><a class="button primary" href="./maps-demo.html">Try the trip ↗</a><a class="text-link" href="../#works">More work ↗</a></div></div></section></div>
+<footer><a href="../#works">← More work by Joel Jojy</a><p>Independent concept. Unaffiliated with Google or the transport providers shown.</p></footer></main></body></html>
