@@ -68,6 +68,24 @@
   "worksIntro": "Client projects, independent products and clearly labelled concepts. Explore my contribution and the decisions behind each.",
   "projects": [
     {
+      "title": "Google Maps",
+      "type": "Transportation Super App Concept",
+      "year": "2026",
+      "tags": [
+        "Product Design",
+        "Interaction Design",
+        "Motion",
+        "Frontend"
+      ],
+      "summary": "What if Google Maps became a transportation super app? Compare and book both cabs and a flight from Directions.",
+      "image": "./case-studies/maps-thumb.jpg",
+      "link": "./case-studies/maps.html",
+      "secondaryLink": "./case-studies/maps-demo.html",
+      "secondaryLabel": "Try interactive prototype",
+      "notice": "Independent design exploration",
+      "slug": "maps-transport"
+    },
+    {
       "title": "Spotify B-Side",
       "type": "Mobile Feature Concept",
       "year": "2026",
@@ -247,6 +265,12 @@
   ],
   "caseStudies": [
     {
+      "title": "Google Maps",
+      "copy": "What if Google Maps became a transportation super app? Compare and book both cabs and a flight from Directions.",
+      "link": "./case-studies/maps.html",
+      "label": "Explore the case study"
+    },
+    {
       "title": "Spotify B-Side",
       "copy": "Open a gatefold sleeve to read about another song while the current track keeps playing.",
       "link": "./case-studies/b-side.html",
@@ -324,3 +348,4 @@
     ]
   }
 }
+
